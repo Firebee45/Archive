@@ -1,9 +1,16 @@
 bot/
 Landing page/assets/docs/
 __pycache__/
-*.py[cod].config.json
+*.py[cod]
 .pid
 .state.json
 output.log
+*.log
 .config.json
-.config.json
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+node_modules/
+/backend/src/rust/target/
