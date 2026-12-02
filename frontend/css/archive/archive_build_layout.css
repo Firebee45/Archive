@@ -19,7 +19,8 @@ html,
 }
 
 .Archive-build-page {
-    max-width: 1480px;
+    width: 100%;
+    max-width: none;
 }
 
 .Archive-build {
